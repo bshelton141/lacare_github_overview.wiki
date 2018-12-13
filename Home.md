@@ -1,0 +1,1 @@
+Welcome! This wiki is intended to provide the Data Science and Business Insights teams with processes and tips to effectively leverage GitHub for code review and version control. If you have any questions, please reach out to Brandon Shelton at brandon.michael.shelton@gmail.com.
