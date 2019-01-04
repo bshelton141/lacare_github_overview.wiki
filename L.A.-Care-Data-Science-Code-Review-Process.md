@@ -4,7 +4,7 @@ This post describes best practices of code review for the Enterprise Data Scienc
 
 # Code Review Benefits
 
-_*"None of us is as smart as all of us." --Ken Blanchard*_
+> _*"None of us is as smart as all of us." --Ken Blanchard*_
 
 Code review is traditionally considered a part of software development. However, when data science and business intelligence teams are developing products that are to be operationalized, work products should be placed through the same quality assurance rigor.  Below are some highly-accepted benefits to developing and maintaining a strong team code review culture:
 
